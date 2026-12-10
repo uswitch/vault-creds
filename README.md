@@ -2,7 +2,7 @@
 
 Program (and Docker container) to be run as a sidecar to your application- requesting dynamic database credentials that will be leased while the application is active or requests certificate for the designated ttl
 
-It implements authentication according to [Vault's Kubernetes Authentication flow](https://kubernetes.io/docs/admin/authentication/).
+It implements authentication according to [Vault's Kubernetes Authentication flow](https://kubernetes.io/docs/reference/access-authn-authz/authentication/).
 
 ## Usage
 
